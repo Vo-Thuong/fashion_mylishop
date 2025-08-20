@@ -1,0 +1,84 @@
+/* Tổng thể */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Tiêu đề trang */
+.page-header {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    border-bottom: 3px solid #ff9800;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+/* Khối chứa form */
+.col-lg-7 {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Nhãn */
+label {
+    font-weight: bold;
+    color: #555;
+}
+
+/* Ô nhập liệu */
+input[type="text"],
+input[type="number"],
+input[type="file"],
+textarea,
+select {
+    width: 100%;
+    border: 1px solid #ccc;
+    padding: 8px 10px;
+    border-radius: 4px;
+    transition: border-color 0.3s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #ff9800;
+    outline: none;
+}
+
+/* Nút Thêm */
+.btn-warning {
+    background-color: #ff9800;
+    border: none;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-warning:hover {
+    background-color: #e68900;
+}
+
+/* Nút Reset */
+.btn-default {
+    background-color: gray;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn-default:hover {
+    background-color: #5a5a5a;
+}
+
+/* Cảnh báo lỗi */
+span[style*="color: red"] {
+    display: block;
+    margin-top: 5px;
+    font-size: 14px;
+}

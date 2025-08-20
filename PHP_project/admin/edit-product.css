@@ -1,0 +1,92 @@
+/* Reset cơ bản */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Vùng tiêu đề */
+h1.page-header {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Khung form */
+.col-lg-7 {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px 30px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Label */
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 6px;
+    display: inline-block;
+    color: #444;
+}
+
+/* Input & Select & Textarea */
+.form-control {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Ảnh sản phẩm */
+.form-group img {
+    display: block;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+/* Radio button */
+.radio-inline {
+    margin-right: 15px;
+}
+
+/* Nút chỉnh sửa */
+.btn-warning.btn-lg {
+    background-color: #ff9800;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-warning.btn-lg:hover {
+    background-color: #e68900;
+    cursor: pointer;
+}
+
+/* Khoảng cách giữa các nhóm */
+.form-group {
+    margin-bottom: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .col-lg-7 {
+        padding: 15px;
+    }
+
+    .btn-warning.btn-lg {
+        width: 100%;
+    }
+}
